@@ -1,0 +1,1 @@
+Firebase Shop proof-of-concept. See ChatGPT instructions for setup.
